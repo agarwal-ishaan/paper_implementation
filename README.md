@@ -23,32 +23,4 @@ Each paper goes through the same loop:
 |---|---|---|
 | Deep Networks with Stochastic Depth | [`stochastic_depth/`](stochastic_depth/) | ✅ implemented — [notebook](stochastic_depth/stochastic_depth.ipynb), [writeup](stochastic_depth/README.md) |
 | LoRA | [`lora/`](lora/) | ✅ implemented — [notebook](lora/lora.ipynb), [writeup](lora/README.md) |
-| A Watermark for Large Language Models | [`llm_watermark/`](llm_watermark/) | not yet |
-| Amortized Planning with Large-Scale Transformers (Chess) | [`amortized_planning_chess/`](amortized_planning_chess/) | not yet |
-| CLASP | [`clasp/`](clasp/) | not yet |
-| Cold Diffusion | [`cold_diffusion/`](cold_diffusion/) | not yet |
-| Contrastive Decoding | [`contrastive_decoding/`](contrastive_decoding/) | not yet |
-| Training data-efficient image transformers (DeiT) | [`deit/`](deit/) | not yet |
 | DistillBERT | [`DistillBERT/`](DistillBERT/) | 🚧 design + plan written, not yet implemented |
-| DoRA | [`dora/`](dora/) | not yet |
-| EfficientNet | [`efficientnet/`](efficientnet/) | not yet |
-| How Attentive are Graph Attention Networks (GATv2) | [`gatv2/`](gatv2/) | not yet |
-| Graph Attention Networks (GAT) | [`graph_attention_networks/`](graph_attention_networks/) | not yet |
-| Image2StyleGAN++ | [`image2stylegan_plus_plus/`](image2stylegan_plus_plus/) | not yet |
-| Neural ODEs | [`neural_odes/`](neural_odes/) | not yet |
-| PatchTST (A Time Series is Worth 64 Words) | [`patchtst_time_series/`](patchtst_time_series/) | not yet |
-| PerSAM (Personalize Segment Anything with One Shot) | [`persam/`](persam/) | not yet |
-| Prefix-Tuning | [`prefix_tuning/`](prefix_tuning/) | not yet |
-| Retrieval-Augmented Generation (RAG) | [`rag/`](rag/) | not yet |
-| RePaint | [`repaint/`](repaint/) | not yet |
-| RePlug | [`replug/`](replug/) | not yet |
-| 3D Self-Supervised Methods for Medical Imaging | [`self_supervised_medical_imaging/`](self_supervised_medical_imaging/) | not yet |
-| Simplifying Graph Convolutional Networks (SGC) | [`sgc/`](sgc/) | not yet |
-| Show, Attend and Tell | [`show_attend_tell/`](show_attend_tell/) | not yet |
-| SimpleShot | [`simpleshot/`](simpleshot/) | not yet |
-| A Close Look at Deep Learning with Small Data | [`small_data_deep_learning/`](small_data_deep_learning/) | not yet |
-| SteganoGAN | [`steganogan/`](steganogan/) | not yet |
-| TimeGANs | [`timegan/`](timegan/) | not yet |
-| Investigating the Limitations of Transformers with Simple Arithmetic Tasks | [`transformer_arithmetic_limitations/`](transformer_arithmetic_limitations/) | not yet |
-| Tree of Thoughts | [`tree_of_thoughts/`](tree_of_thoughts/) | not yet |
-| Generating Natural Questions About an Image | [`visual_question_generation/`](visual_question_generation/) | not yet |
