@@ -1,0 +1,313 @@
+{
+ "prompt": "The history of the steam engine begins with",
+ "rounds": [
+  {
+   "kept": [
+    " the"
+   ],
+   "rejected": [
+    " introduction"
+   ],
+   "from_target": [
+    " invention"
+   ]
+  },
+  {
+   "kept": [
+    " of"
+   ],
+   "rejected": [
+    " steam"
+   ],
+   "from_target": [
+    " the"
+   ]
+  },
+  {
+   "kept": [
+    " steam",
+    " engine"
+   ],
+   "rejected": [
+    "."
+   ],
+   "from_target": [
+    " in"
+   ]
+  },
+  {
+   "kept": [
+    " the"
+   ],
+   "rejected": [
+    " 18"
+   ],
+   "from_target": [
+    " early"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " 19"
+   ],
+   "from_target": [
+    " 1800"
+   ]
+  },
+  {
+   "kept": [
+    "s",
+    ".",
+    " The",
+    " steam"
+   ],
+   "rejected": [],
+   "from_target": [
+    " engine"
+   ]
+  },
+  {
+   "kept": [
+    " was"
+   ],
+   "rejected": [
+    " a"
+   ],
+   "from_target": [
+    " invented"
+   ]
+  },
+  {
+   "kept": [
+    " by"
+   ],
+   "rejected": [
+    " the"
+   ],
+   "from_target": [
+    " a"
+   ]
+  },
+  {
+   "kept": [
+    " German"
+   ],
+   "rejected": [
+    " engineer"
+   ],
+   "from_target": [
+    " named"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " Karl"
+   ],
+   "from_target": [
+    " Johann"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " von"
+   ],
+   "from_target": [
+    " Friedrich"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " von"
+   ],
+   "from_target": [
+    " B"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    "\u00fc"
+   ],
+   "from_target": [
+    "\u00f6"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    "l"
+   ],
+   "from_target": [
+    "hm"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    ","
+   ],
+   "from_target": [
+    "-"
+   ]
+  },
+  {
+   "kept": [
+    "B"
+   ],
+   "rejected": [
+    "\u00f6"
+   ],
+   "from_target": [
+    "aw"
+   ]
+  },
+  {
+   "kept": [
+    "erk"
+   ],
+   "rejected": [
+    ","
+   ],
+   "from_target": [
+    "."
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " The"
+   ],
+   "from_target": [
+    " He"
+   ]
+  },
+  {
+   "kept": [
+    " was"
+   ],
+   "rejected": [
+    " the"
+   ],
+   "from_target": [
+    " a"
+   ]
+  },
+  {
+   "kept": [],
+   "rejected": [
+    " German"
+   ],
+   "from_target": [
+    " professor"
+   ]
+  },
+  {
+   "kept": [
+    " of"
+   ],
+   "rejected": [
+    " mechanical"
+   ],
+   "from_target": [
+    " mechanics"
+   ]
+  },
+  {
+   "kept": [
+    " at",
+    " the",
+    " University",
+    " of"
+   ],
+   "rejected": [],
+   "from_target": [
+    " Bon"
+   ]
+  },
+  {
+   "kept": [
+    "n"
+   ],
+   "rejected": [
+    ","
+   ],
+   "from_target": [
+    "."
+   ]
+  },
+  {
+   "kept": [
+    " He",
+    " was"
+   ],
+   "rejected": [
+    " a"
+   ],
+   "from_target": [
+    " also"
+   ]
+  },
+  {
+   "kept": [
+    " a",
+    " professor",
+    " of"
+   ],
+   "rejected": [
+    " mechanical"
+   ],
+   "from_target": [
+    " chemistry"
+   ]
+  },
+  {
+   "kept": [
+    " at",
+    " the",
+    " University",
+    " of"
+   ],
+   "rejected": [],
+   "from_target": [
+    " Bon"
+   ]
+  },
+  {
+   "kept": [
+    "n",
+    "."
+   ],
+   "rejected": [
+    "\n"
+   ],
+   "from_target": [
+    " He"
+   ]
+  },
+  {
+   "kept": [
+    " was"
+   ],
+   "rejected": [
+    " also"
+   ],
+   "from_target": [
+    " a"
+   ]
+  },
+  {
+   "kept": [
+    " member",
+    " of"
+   ],
+   "rejected": [],
+   "from_target": [
+    " the"
+   ]
+  }
+ ]
+}

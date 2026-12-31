@@ -23,4 +23,5 @@ Each paper goes through the same loop:
 |---|---|---|
 | Deep Networks with Stochastic Depth | [`stochastic_depth/`](stochastic_depth/) | ✅ implemented — [notebook](stochastic_depth/stochastic_depth.ipynb), [writeup](stochastic_depth/README.md) |
 | LoRA | [`lora/`](lora/) | ✅ implemented — [notebook](lora/lora.ipynb), [writeup](lora/README.md) |
+| Fast Inference from Transformers via Speculative Decoding | [`speculative_decoding/`](speculative_decoding/) | ✅ implemented — [notebook](speculative_decoding/speculative_decoding.ipynb), [writeup](speculative_decoding/README.md) |
 | DistillBERT | [`DistillBERT/`](DistillBERT/) | 🚧 design + plan written, not yet implemented |

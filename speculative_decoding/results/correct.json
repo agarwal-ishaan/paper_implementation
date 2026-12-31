@@ -1,0 +1,22 @@
+{
+ "largest_logit_difference_from_hugging_face": 3.4332275390625e-05,
+ "wrong_draws_out_of_10000": 0,
+ "greedy_first_difference": {
+  "torch.float32": {
+   "history": null,
+   "story": null,
+   "news": null,
+   "code": null,
+   "dialogue": null,
+   "recipe": null
+  },
+  "torch.float16": {
+   "history": null,
+   "story": null,
+   "news": null,
+   "code": null,
+   "dialogue": null,
+   "recipe": 30
+  }
+ }
+}
